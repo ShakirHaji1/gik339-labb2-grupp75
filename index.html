@@ -2,82 +2,72 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+    <!-- Teckenkodning så att å, ä och ö visas rätt -->
     <meta charset="UTF-8">
+    <!-- Gör sidan responsiv på mobila enheter -->
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Labb 2 - Grupp 75</title>
 
-    <style>
-    /* Sets the background color of the entire page */
-    html { background: #121418; }
+   <style>
+  html { background: #121418; }
 
-    /* Styles the main body container */
-    body {
-        font-family: "Segoe UI", system-ui, sans-serif;
-        max-width: 400px;
-        margin: 40px auto;
-        padding: 24px 28px;
-        background: #1e2128;
-        border-radius: 12px;
-        box-shadow: 0 4px 20px rgba(0, 0, 0, 0.5);
-        color: #e6e6e6;
-    }
+  body {
+    font-family: "Segoe UI", system-ui, sans-serif;
+    max-width: 400px;
+    margin: 40px auto;
+    padding: 24px 28px;
+    background: #1e2128;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.5);
+    color: #e6e6e6;
+  }
 
-    /* Styles the main heading */
-    h1 { font-size: 1.6rem; margin: 0 0 20px; }
+  h1 { font-size: 1.6rem; margin: 0 0 20px; }
 
-    /* Styles the labels above the input fields */
-    label { display: block; font-weight: 600; margin: 12px 0 4px; }
+  label { display: block; font-weight: 600; margin: 12px 0 4px; }
 
-    /* Styles the text input fields */
-    .textfield {
-        width: 100%;
-        box-sizing: border-box;
-        padding: 8px 10px;
-        background: #2a2e37;
-        color: #e6e6e6;
-        border: 1px solid #3a3f4b;
-        border-radius: 6px;
-        font-size: 1rem;
-    }
+  .textfield {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 8px 10px;
+    background: #2a2e37;
+    color: #e6e6e6;
+    border: 1px solid #3a3f4b;
+    border-radius: 6px;
+    font-size: 1rem;
+  }
 
-    /* Changes the appearance of an input field when selected */
-    .textfield:focus {
-        outline: none;
-        border-color: #6c8cff;
-        box-shadow: 0 0 0 3px rgba(108, 140, 255, 0.25);
-    }
+  .textfield:focus {
+    outline: none;
+    border-color: #6c8cff;
+    box-shadow: 0 0 0 3px rgba(108, 140, 255, 0.25);
+  }
 
-    /* Displays the checkbox label next to the checkbox */
-    label[for="divStyle"] { display: inline-block; margin-right: 6px; }
+  label[for="divStyle"] { display: inline-block; margin-right: 6px; }
+  .checkbox { width: 18px; height: 18px; vertical-align: middle; accent-color: #6c8cff; }
 
-    /* Sets the size and color of the checkbox */
-    .checkbox { width: 18px; height: 18px; vertical-align: middle; accent-color: #6c8cff; }
+  #removeButton {
+    display: block;
+    margin-top: 16px;
+    padding: 8px 16px;
+    background: #e5484d;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 1rem;
+    cursor: pointer;
+  }
 
-    /* Styles the remove button */
-    #removeButton {
-        display: block;
-        margin-top: 16px;
-        padding: 8px 16px;
-        background: #e5484d;
-        color: white;
-        border: none;
-        border-radius: 6px;
-        font-size: 1rem;
-        cursor: pointer;
-    }
+  #removeButton:hover { background: #c93b40; }
 
-    /* Changes the button color when the mouse hovers over it */
-    #removeButton:hover { background: #c93b40; }
-
-    /* Styles the box where content will be displayed */
-    #box {
-        height: 120px;
-        margin-top: 16px;
-        padding: 10px;
-        border: 2px dashed #4a4f5c;
-        border-radius: 8px;
-    }
-    </style>
+  #box {
+    height: 120px;
+    margin-top: 16px;
+    padding: 10px;
+    border: 2px dashed #4a4f5c;
+    border-radius: 8px;
+  }
+</style>
 
 </head>
 <body>
@@ -85,25 +75,19 @@
 <!-- Displays the main heading -->
 <h1>Labb 2 - Grupp 75</h1>
 
-<!-- Input field for entering a color -->
 <label for="color">Färg</label>
 <input type="text" name="color" id="color" class="textfield">
 
-<!-- Input field for entering content -->
 <label for="content">Innehåll</label>
 <input type="text" name="content" id="content" class="textfield">
 
-<!-- Checkbox for changing the style of the box -->
 <label for="divStyle">Stil på box</label>
 <input type="checkbox" name="divStyle" id="divStyle" class="checkbox">
 
-<!-- Button for removing content from the box -->
 <button id="removeButton">Ta bort</button>
 
-<!-- Container where the content will be displayed -->
 <div id="box"></div>
 
-<!-- Links the external JavaScript file -->
 <script src="script.js"></script>
 
 </body>
