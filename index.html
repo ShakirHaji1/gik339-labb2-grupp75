@@ -1,31 +1,38 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+    <!-- Teckenkodning så att å, ä och ö visas rätt -->
     <meta charset="UTF-8">
+    <!-- Gör sidan responsiv på mobila enheter -->
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Labb 2 - Grupp 75</title>
 
    <style>
+  /* Mörk bakgrund för hela sidan */
   html { background: #121418; }
 
+  /* Själva "kortet" som allt innehåll ligger i, centrerat på sidan */
   body {
     font-family: "Segoe UI", system-ui, sans-serif;
     max-width: 400px;
-    margin: 40px auto;
+    margin: 40px auto;                          /* auto centrerar horisontellt */
     padding: 24px 28px;
     background: #1e2128;
-    border-radius: 12px;
-    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.5);
+    border-radius: 12px;                        /* rundade hörn */
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.5);  /* skugga under kortet */
     color: #e6e6e6;
   }
 
+  /* Rubrik */
   h1 { font-size: 1.6rem; margin: 0 0 20px; }
 
+  /* Etiketter hamnar på egen rad ovanför sina fält */
   label { display: block; font-weight: 600; margin: 12px 0 4px; }
 
+  /* Textfälten (färg och innehåll) */
   .textfield {
     width: 100%;
-    box-sizing: border-box;
+    box-sizing: border-box;   /* padding räknas in i bredden */
     padding: 8px 10px;
     background: #2a2e37;
     color: #e6e6e6;
@@ -34,15 +41,19 @@
     font-size: 1rem;
   }
 
+  /* Blå kant och glöd när textfältet är markerat */
   .textfield:focus {
     outline: none;
     border-color: #6c8cff;
     box-shadow: 0 0 0 3px rgba(108, 140, 255, 0.25);
   }
 
+  /* Etiketten för checkboxen står på samma rad som rutan */
   label[for="divStyle"] { display: inline-block; margin-right: 6px; }
+  /* Storlek och färg på checkboxen */
   .checkbox { width: 18px; height: 18px; vertical-align: middle; accent-color: #6c8cff; }
 
+  /* Röd "Ta bort"-knapp */
   #removeButton {
     display: block;
     margin-top: 16px;
@@ -52,16 +63,18 @@
     border: none;
     border-radius: 6px;
     font-size: 1rem;
-    cursor: pointer;
+    cursor: pointer;          /* handpekare när man hovrar */
   }
 
+  /* Mörkare röd när man hovrar över knappen */
   #removeButton:hover { background: #c93b40; }
 
+  /* Boxen som JavaScript ändrar färg, innehåll och stil på */
   #box {
     height: 120px;
     margin-top: 16px;
     padding: 10px;
-    border: 2px dashed #4a4f5c;
+    border: 2px dashed #4a4f5c;   /* streckad kant */
     border-radius: 8px;
   }
 </style>
@@ -70,19 +83,25 @@
 <body>
 <h1>Labb 2 - Grupp 75</h1>
 
+<!-- Textfält för boxens färg -->
 <label for="color">Färg</label>
 <input type="text" name="color" id="color" class="textfield">
 
+<!-- Textfält för boxens innehåll (text) -->
 <label for="content">Innehåll</label>
 <input type="text" name="content" id="content" class="textfield">
 
+<!-- Checkbox som slår på eller av en stil på boxen -->
 <label for="divStyle">Stil på box</label>
 <input type="checkbox" name="divStyle" id="divStyle" class="checkbox">
 
+<!-- Knapp som tar bort boxen -->
 <button id="removeButton">Ta bort</button>
 
+<!-- Boxen som påverkas av fälten ovan -->
 <div id="box"></div>
 
+<!-- JavaScript laddas sist så att alla element redan finns på sidan -->
 <script src="script.js"></script>
 </body>
 </html>
