@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Labb 2 - Grupp 75</title>
+
+   <style>
+  html { background: #121418; }
+
+  body {
+    font-family: "Segoe UI", system-ui, sans-serif;
+    max-width: 400px;
+    margin: 40px auto;
+    padding: 24px 28px;
+    background: #1e2128;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.5);
+    color: #e6e6e6;
+  }
+
+  h1 { font-size: 1.6rem; margin: 0 0 20px; }
+
+  label { display: block; font-weight: 600; margin: 12px 0 4px; }
+
+  .textfield {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 8px 10px;
+    background: #2a2e37;
+    color: #e6e6e6;
+    border: 1px solid #3a3f4b;
+    border-radius: 6px;
+    font-size: 1rem;
+  }
+
+  .textfield:focus {
+    outline: none;
+    border-color: #6c8cff;
+    box-shadow: 0 0 0 3px rgba(108, 140, 255, 0.25);
+  }
+
+  label[for="divStyle"] { display: inline-block; margin-right: 6px; }
+  .checkbox { width: 18px; height: 18px; vertical-align: middle; accent-color: #6c8cff; }
+
+  #removeButton {
+    display: block;
+    margin-top: 16px;
+    padding: 8px 16px;
+    background: #e5484d;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 1rem;
+    cursor: pointer;
+  }
+
+  #removeButton:hover { background: #c93b40; }
+
+  #box {
+    height: 120px;
+    margin-top: 16px;
+    padding: 10px;
+    border: 2px dashed #4a4f5c;
+    border-radius: 8px;
+  }
+</style>
+
+</head>
+<body>
+<h1>Labb 2 - Grupp 75</h1>
+
+<label for="color">Färg</label>
+<input type="text" name="color" id="color" class="textfield">
+
+<label for="content">Innehåll</label>
+<input type="text" name="content" id="content" class="textfield">
+
+<label for="divStyle">Stil på box</label>
+<input type="checkbox" name="divStyle" id="divStyle" class="checkbox">
+
+<button id="removeButton">Ta bort</button>
+
+<div id="box"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
